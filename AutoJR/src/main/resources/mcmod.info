@@ -1,0 +1,16 @@
+[
+  {
+    "modid": "autojr",
+    "name": "AutoJR",
+    "description": "Automatically performs a Jump Reset when the player takes damage.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["AutoJR"],
+    "credits": "",
+    "logoFile": "",
+    "screenshots": [],
+    "dependencies": []
+  }
+]
